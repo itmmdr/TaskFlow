@@ -1,7 +1,7 @@
 # Todo App 📝
 
 A simple command-line task manager built with Python. Tasks are stored in a JSON file, allowing them to persist between program runs.
-
+ 
 ## Features
 
 - Add multiple tasks
